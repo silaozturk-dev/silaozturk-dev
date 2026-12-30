@@ -1,0 +1,12 @@
+:root {
+    --ana-renk: #243b53;
+    --vurgu-renk: #d69e36;
+    --arka-plan: #f5f7fa;
+    --yazi-renk: #243b53;
+}
+
+body {
+    background-color: var(--arka-plan);
+    color: var(--yazi-renk);
+    font-family: Arial, sans-serif;
+}
